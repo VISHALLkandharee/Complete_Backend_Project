@@ -59,8 +59,7 @@ const registerUser = async (req: Request, res: Response) => {
     res.status(201).json({
       success: true,
       data: "User registered successfully",
-      user: newUser,
-      refreshToken,
+      user: newUser
     });
   } catch (error) {
     res.status(500).json({
